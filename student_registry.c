@@ -5,7 +5,7 @@
 struct Student students[MAX];
 int count = 0;
 
-/* put all your functions here:
+
    addStudent()
    displayStudents()
    searchByID()
@@ -13,4 +13,4 @@ int count = 0;
    findByMajor()
    saveStudentsToFile()
    loadStudentsFromFile()
-*/
+
